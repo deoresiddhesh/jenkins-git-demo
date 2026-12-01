@@ -1,5 +1,5 @@
 public class Hello {
   public static void main ( String[] args){
-    System.out.println("build 1 : hello from git and jenkins");
+    System.out.println("build 2 : automatic build triger on jenkins");
   }
 }  
